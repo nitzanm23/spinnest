@@ -1,4 +1,4 @@
-# CI/CD for Fantasy Music Player
+# CI/CD for SpinNest
 #
 # On every push to main:  validate  ->  package the site  ->  deploy to GitHub Pages
 # On every pull request:  validate only (nothing is published)

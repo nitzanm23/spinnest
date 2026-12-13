@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: opening screen.
+ * SpinNest: opening screen.
  *
  * Loaded in <head> without `defer`, so `.is-loading` is set on <html> before the first paint
  * and the app never flashes. It also adds `.has-js`, which shows the playback controls. With

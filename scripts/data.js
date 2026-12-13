@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: track list.
+ * SpinNest: track list.
  *
  * Kept apart from app.js so tracks can be added, renamed, or reordered without touching the
  * player logic. The order here is the playlist order.

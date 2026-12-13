@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: opening screen.
+ * SpinNest: opening screen.
  *
  * scripts/page-loader.js adds `.is-loading` to <html> before first paint, then swaps it for
  * `.is-loaded`. Every rule here depends on one of those classes, so with JavaScript disabled

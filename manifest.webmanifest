@@ -1,6 +1,6 @@
 {
-  "name": "Fantasy Music Player",
-  "short_name": "Fantasy Music",
+  "name": "SpinNest",
+  "short_name": "SpinNest",
   "description": "A mobile-first music player demo built with HTML, CSS, and vanilla JavaScript.",
   "start_url": "./",
   "scope": "./",

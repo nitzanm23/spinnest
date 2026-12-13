@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: "demo only" notice.
+ * SpinNest: "demo only" notice.
  *
  * The playlist cards on the home screen are sample content with no tracks behind them. They
  * carry `data-demo="<feature>"`. Tapping one shows a short message instead of silently doing

@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: app behavior.
+ * SpinNest: app behavior.
  *
  * One <audio> element drives every view. The UI follows the audio element's own events (play,
  * pause, timeupdate, ended) instead of polling, so the mini bar, the full-screen player, the
@@ -13,7 +13,7 @@
     CAROUSEL_INTERVAL_MS: 3000,
     RESTART_THRESHOLD_S: 3, // "Previous" restarts the track if it has played longer than this
     SEEK_STEP_S: 10, // lock-screen and headset seek buttons
-    STORAGE_KEY: "fantasy-music-player:v1", // name:version; bump v1 if the saved shape changes
+    STORAGE_KEY: "spinnest:v1", // name:version; bump v1 if the saved shape changes
     ICON_SPRITE: "./assets/icons/icons.svg",
   });
 
@@ -401,7 +401,7 @@
     navigator.mediaSession.metadata = new MediaMetadata({
       title: song.name,
       artist: song.artist,
-      album: "Fantasy Music Player",
+      album: "SpinNest",
       artwork: [
         {
           src: new URL(song.cover, document.baseURI).href,

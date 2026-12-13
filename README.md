@@ -2,14 +2,14 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="Fantasy Music Player logo" width="420" />
+  <img src="./assets/logos/logo.svg" alt="SpinNest logo" width="420" />
 
-  <h1>🎧 Fantasy Music Player</h1>
+  <h1>🎧 SpinNest</h1>
 
   <h3>A mobile-first music app built with HTML, CSS, and vanilla JavaScript.</h3>
 
   <p>
-    <a href="https://nitzanm23.github.io/fantasy-music-player/">
+    <a href="https://nitzanm23.github.io/spinnest/">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit-4CAF50?style=for-the-badge" alt="Open the live demo" />
     </a>
   </p>
@@ -18,22 +18,22 @@
     <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5" />
     <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white" alt="CSS3" />
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
-    <a href="https://github.com/nitzanm23/fantasy-music-player/actions/workflows/ci.yml">
-      <img src="https://github.com/nitzanm23/fantasy-music-player/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+    <a href="https://github.com/nitzanm23/spinnest/actions/workflows/ci.yml">
+      <img src="https://github.com/nitzanm23/spinnest/actions/workflows/ci.yml/badge.svg" alt="CI status" />
     </a>
   </p>
 
 </div>
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Fantasy Music Player demo: opening screen, mini player, full-screen player, shuffle, playlist, and About sheet" width="300" />
+  <img src="./docs/demo.gif" alt="SpinNest demo: opening screen, mini player, full-screen player, shuffle, playlist, and About sheet" width="300" />
 </p>
 
 ---
 
 ## 🎯 Overview
 
-**Fantasy Music Player** is a single-page music app designed for phones, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript. On larger screens it stays a phone-sized column, like a mobile app preview.
+**SpinNest** is a single-page music app designed for phones, built as a portfolio project with semantic HTML, modular CSS, and vanilla JavaScript. On larger screens it stays a phone-sized column, like a mobile app preview.
 
 The original player follows the Modern Web music player tutorial credited below. I rebuilt it into a fuller app: a mini player that opens into a full-screen player, a playlist drawer, shuffle and repeat, lock-screen controls, saved settings, an About sheet, and home screen install.
 
@@ -69,7 +69,7 @@ The original player follows the Modern Web music player tutorial credited below.
 - **Clear button states:** Play/Pause is one button whose label changes with the state. Shuffle, repeat, and mute use `aria-pressed`, and an active mode shows a dot as well as a color.
 - **Motion that respects people:** The featured slideshow has a pause button (WCAG 2.2.2), pauses on hover, and does not move at all with `prefers-reduced-motion`.
 - **Original artwork:** Every cover, playlist tile, and featured banner was made for this project as a code-drawn SVG scene and exported to WebP (about 0.3 MB in total). The font is self-hosted, and the 17 icons ship as one SVG sprite instead of a full icon font.
-- **Defensive saved settings:** Each saved value is checked on load, so a missing, out-of-range, or hand-edited value falls back to its default instead of stopping playback. The data lives under a versioned key (`fantasy-music-player:v1`), so a future change to its shape can ship as `v2`.
+- **Defensive saved settings:** Each saved value is checked on load, so a missing, out-of-range, or hand-edited value falls back to its default instead of stopping playback. The data lives under a versioned key (`spinnest:v1`), so a future change to its shape can ship as `v2`.
 - **Works without JavaScript:** The opening screen never blocks the page, and a short message replaces the play button.
 
 ---
@@ -87,7 +87,7 @@ The original player follows the Modern Web music player tutorial credited below.
 ## 📁 Project Structure
 
 ```text
-fantasy-music-player/
+spinnest/
 ├── index.html
 ├── manifest.webmanifest  # home screen name, colors, and icons (install as an app)
 ├── sitemap.xml           # page list for search engines, linked from the root robots.txt
@@ -170,7 +170,7 @@ Checked in Chrome at 320, 360, 390, 768, and 1440px with touch emulation on the 
 
 - **Tutorial:** [How to create Music player with pure HTML, CSS, JS](https://dev.to/kunaal438/how-to-create-music-player-with-pure-html-css-js-34lc) by kunaal438 (Modern Web).
 - **Music:** All eight tracks are by [Tanner Helland](https://github.com/tannerhelland/free-music), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files are used unchanged and renamed to match the track titles: _Daybreak_, _A Memory Away_, _The Forest Awakes_, _From Here_, _Syntheticity_, _Destiny_, _Familiar Roads_, and _Lost Islands_.
-- **Artwork:** The track covers, playlist tiles, and featured banners are original artwork made for this project. Playlist names are sample content.
+- **Artwork:** The logo, the mark, and the app icons are my own design. The track covers, playlist tiles, and featured banners are original artwork made for this project. Playlist names are sample content.
 - **Libraries & fonts:** Fredoka (OFL 1.1) and Font Awesome Free icons (CC BY 4.0). License files are in `vendor/`.
 - **License:** My own code is released under the [MIT License](LICENSE). Third-party assets above keep their own terms.
 

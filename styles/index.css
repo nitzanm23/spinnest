@@ -1,5 +1,5 @@
 /**
- * Fantasy Music Player: app layout and components.
+ * SpinNest: app layout and components.
  *
  * The app is a phone-sized column (max 425px) centered on larger screens. The home screen
  * scrolls on its own, while the player and the playlist drawer are layers inside the same
@@ -113,7 +113,6 @@ body {
 .home__logo {
   width: 54px;
   height: 54px;
-  filter: invert(100%);
 }
 
 .home__eyebrow {
@@ -145,7 +144,7 @@ body {
   margin-top: var(--space-1);
 }
 
-/* Same credit-link style as the footers of the other Fantasy projects: icon, no underline. */
+/* Same credit-link style as the footers of my other projects: icon, no underline. */
 .home__credit a {
   color: var(--color-text);
   text-decoration: none;
