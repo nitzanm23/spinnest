@@ -16,7 +16,8 @@
   --color-primary: #63ff69;
   --color-secondary: #000000;
   --color-alpha: rgba(0, 0, 0, 0.5);
-  --color-loader-background: rgb(173, 169, 150);
+  /* Same as theme-color, so the install splash and the loader match. */
+  --color-loader-background: #141414;
   --color-focus: #63ff69;
   --color-on-primary: #0b0b0b;
 
@@ -74,7 +75,6 @@
   /* ========== EFFECTS ========== */
   --shadow-soft: 0 15px 40px var(--color-alpha);
   --shadow-strong: 0 24px 70px rgba(0, 0, 0, 0.5);
-  --drop-shadow-black: drop-shadow(-6.4px 6.2px 8px rgba(0, 0, 0, 0.6));
   --blur-glass: blur(50px);
 
   /* ========== MOTION ========== */

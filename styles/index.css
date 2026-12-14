@@ -7,10 +7,6 @@
  */
 
 /* ========== UTILITIES ========== */
-.u-shadow-black {
-  filter: var(--drop-shadow-black);
-}
-
 .sr-only {
   position: absolute;
   width: 1px;
