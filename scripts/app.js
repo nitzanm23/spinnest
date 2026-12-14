@@ -13,7 +13,7 @@
     CAROUSEL_INTERVAL_MS: 3000,
     RESTART_THRESHOLD_S: 3, // "Previous" restarts the track if it has played longer than this
     SEEK_STEP_S: 10, // lock-screen and headset seek buttons
-    STORAGE_KEY: "spinnest:v1", // name:version; bump v1 if the saved shape changes
+    STORAGE_KEY: "spinnest:player:v1", // name:key:version; bump v1 if the saved shape changes
     ICON_SPRITE: "./assets/icons/icons.svg",
   });
 
