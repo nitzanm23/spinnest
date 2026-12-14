@@ -107,8 +107,9 @@ body {
 }
 
 .home__logo {
-  width: 54px;
-  height: 54px;
+  display: block;
+  width: auto;
+  height: 48px;
 }
 
 .home__eyebrow {
@@ -119,8 +120,7 @@ body {
 }
 
 .home__title {
-  font-size: clamp(22px, 6vw, 30px);
-  font-weight: var(--font-weight-semibold);
+  line-height: 0;
 }
 
 .home__about-button {
