@@ -2,7 +2,10 @@
 
 <div align="center">
 
-  <img src="./assets/logos/logo.svg" alt="SpinNest logo" width="420" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logos/logo-dark.svg" />
+    <img src="./assets/logos/logo.svg" alt="SpinNest logo" width="420" />
+  </picture>
 
   <h1>🎧 SpinNest</h1>
 
