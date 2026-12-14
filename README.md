@@ -80,7 +80,7 @@ The original player follows the Modern Web music player tutorial credited below.
 - **Vanilla JavaScript:** Media Session API, `localStorage`, `<dialog>`, `inert`. No framework or build step
 - **Fredoka:** self-hosted variable font in `vendor/fonts/`
 - **Font Awesome Free 6.7.2:** 16 icons in one SVG sprite (`assets/icons/icons.svg`), plus one icon of my own
-- **GitHub Actions:** HTML validation, Lighthouse CI, and GitHub Pages deployment
+- **GitHub Actions:** Prettier check, HTML validation, Lighthouse CI, and GitHub Pages deployment
 
 ---
 
@@ -131,7 +131,7 @@ Then open the address it prints (usually `http://localhost:8080`). Use a server 
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): Prettier checks the formatting, `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
 
 ### Testing
 

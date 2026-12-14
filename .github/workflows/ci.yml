@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   validate:
-    name: Validate HTML & Lighthouse
+    name: Format, validate HTML & Lighthouse
     runs-on: ubuntu-latest
     steps:
       - name: Check out the code
@@ -35,6 +35,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
+
+      # Fails if any file is not in Prettier's default format.
+      - name: Check formatting
+        run: npx --yes prettier@3.10.2 --check .
 
       # Checks index.html against the HTML standard and common accessibility rules.
       # Two purely stylistic rules (doctype casing, self-closing tags) are turned off
