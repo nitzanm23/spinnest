@@ -136,6 +136,15 @@ body {
   text-align: center;
 }
 
+/* The logo above the credit lines, a little quieter than the one at the top */
+.home__credit-logo {
+  display: block;
+  width: auto;
+  height: 30px;
+  margin: 0 auto var(--space-3);
+  opacity: 0.9;
+}
+
 .home__credit p + p {
   margin-top: var(--space-1);
 }
