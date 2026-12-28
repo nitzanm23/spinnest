@@ -136,7 +136,7 @@ body {
   text-align: center;
 }
 
-/* The logo above the credit lines, a little quieter than the one at the top */
+/* The logo above the credit lines, a little quieter than the one at the top. */
 .home__credit-logo {
   display: block;
   width: auto;
@@ -277,7 +277,7 @@ body {
   line-height: 1.15;
 }
 
-/* ========== RANGE INPUTS (seek, volume) ========== */
+/* ========== RANGE INPUTS (SEEK, VOLUME) ========== */
 /* app.js sets --fill (0%-100%) so the played part of the track is drawn in the accent color. */
 .range {
   --fill: 0%;

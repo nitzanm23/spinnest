@@ -53,7 +53,7 @@
   --mini-player-height: 76px;
   --tap-target: 44px;
 
-  /* Notches and home indicators on full-screen phones (viewport-fit=cover) */
+  /* Notches and home indicators on full-screen phones (viewport-fit=cover). */
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 
