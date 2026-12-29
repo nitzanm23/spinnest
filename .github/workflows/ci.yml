@@ -48,8 +48,9 @@ jobs:
 
       # Serves the folder locally and runs Lighthouse 3 times (Chrome is preinstalled on GitHub's
       # Ubuntu runners). The build fails if Accessibility, Best Practices or SEO drop below 95.
-      # Performance is a warning only, because the opening screen lowers it by design. The report
-      # link appears in the step log.
+      # Performance must reach 80 on the median of the three runs, which leaves room for the opening
+      # screen, and the JavaScript each page loads must stay within its budget. The report link
+      # appears in the step log.
       - name: Run Lighthouse CI
         run: npx --yes @lhci/cli@0.16.1 autorun --config=.github/lighthouserc.json
 

@@ -134,7 +134,7 @@ Then open the address it prints (usually `http://localhost:8080`). Use a server 
 
 ### CI & deployment
 
-Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): Prettier checks the formatting, `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
+Every push and pull request runs [`ci.yml`](.github/workflows/ci.yml): Prettier checks the formatting, `html-validate` checks the page, and Lighthouse CI fails the run if Accessibility, Best Practices, or SEO drop below 95, if Performance drops below 80 on the median of three runs, or if a page's JavaScript outgrows its budget. Pushes to `main` that pass are deployed to GitHub Pages, publishing only the runtime files. Dependabot opens one grouped update a month for the workflow's actions.
 
 ### Testing
 
