@@ -27,6 +27,7 @@ jobs:
   validate:
     name: Format, validate HTML & Lighthouse
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Check out the code
         uses: actions/checkout@v7
@@ -59,6 +60,7 @@ jobs:
     needs: validate # runs only if every validate step passed
     if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read # check out the code
       pages: read # let configure-pages read the Pages settings
@@ -87,6 +89,7 @@ jobs:
     name: Deploy to GitHub Pages
     needs: package
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       pages: write # publish to GitHub Pages
       id-token: write # prove to Pages that this run comes from this repository
