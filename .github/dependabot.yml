@@ -1,10 +1,10 @@
-# Monthly GitHub Actions updates, grouped into one pull request. CI runs on it.
+# Quarterly GitHub Actions updates, grouped into one pull request. CI runs on it.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: monthly
+      interval: quarterly
     groups:
       actions:
         patterns: ["*"]
